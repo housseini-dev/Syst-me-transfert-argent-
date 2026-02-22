@@ -1,0 +1,19 @@
+=====================================
+         RECU DE RETRAIT
+=====================================
+
+Agence : Agence Centrale
+Date   : 2026-02-19 12:38:07.011443
+Agent  : Ali Moussa
+
+Code Envoi : TR487570
+
+---- BENEFICIAIRE ---- 
+Issa Maman
+
+---- DETAILS ----
+Montant payé : 50000.00 FCFA
+Statut : PAYE
+
+signqture bénéficiaire: _______________
+signature agent: ________________________

@@ -1,0 +1,19 @@
+=====================================
+         RECU DE RETRAIT
+=====================================
+
+Agence : Agence Centrale
+Date   : 2026-02-19 14:19:16.549356
+Agent  : Ali Moussa
+
+Code Envoi : 90610262
+
+---- BENEFICIAIRE ---- 
+Issa Maman
+
+---- DETAILS ----
+Montant payé : 100000.00 FCFA
+Statut : PAYE
+
+signqture bénéficiaire: _______________
+signature agent: ________________________

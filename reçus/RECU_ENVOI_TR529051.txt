@@ -1,0 +1,16 @@
+=====================================
+      RECU D'ENVOI DE TRANSFERT
+=====================================
+
+Agence : Agence Centrale
+Date   : 2026-02-19 12:22:06.295310
+Agent  : Ali Moussa
+
+Code Envoi : TR529051
+
+----expediteur----
+Housseini Mahaman
+
+----destinataire----
+Issa Maman
+

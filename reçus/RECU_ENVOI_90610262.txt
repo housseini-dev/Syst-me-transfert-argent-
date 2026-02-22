@@ -1,0 +1,23 @@
+=====================================
+      RECU D'ENVOI DE TRANSFERT
+=====================================
+
+Agence : Agence Centrale
+Date   : 2026-02-19 14:15:56.498109
+Agent  : Ali Moussa
+
+Code Envoi : 90610262
+
+----expediteur----
+Housseini Mahaman
+
+----destinataire----
+Issa Maman
+
+Destination : Niamey - Niger
+
+---- DETAILS ----
+Montant : 100000.00 FCFA
+Frais   : 300.00 FCFA
+Total   : 100300.0 FCFA
+Signature Agent: _____________
